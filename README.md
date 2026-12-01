@@ -7,7 +7,7 @@
 | Minecraft | 1.20.1 |
 | Loader | Forge 47.x |
 | Version | 0.1.0 |
-| Auteurs | chopa (inspiré d'Electrical Age) |
+| Auteurs | Bready (inspiré d'Electrical Age) |
 
 ## Installation
 
