@@ -1,0 +1,268 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "support": "down"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_down"
+      }
+    },
+    {
+      "when": {
+        "support": "down",
+        "north": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_down_north"
+      }
+    },
+    {
+      "when": {
+        "support": "down",
+        "south": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_down_south"
+      }
+    },
+    {
+      "when": {
+        "support": "down",
+        "west": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_down_west"
+      }
+    },
+    {
+      "when": {
+        "support": "down",
+        "east": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_down_east"
+      }
+    },
+    {
+      "when": {
+        "support": "up"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_up"
+      }
+    },
+    {
+      "when": {
+        "support": "up",
+        "north": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_up_north"
+      }
+    },
+    {
+      "when": {
+        "support": "up",
+        "south": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_up_south"
+      }
+    },
+    {
+      "when": {
+        "support": "up",
+        "west": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_up_west"
+      }
+    },
+    {
+      "when": {
+        "support": "up",
+        "east": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_up_east"
+      }
+    },
+    {
+      "when": {
+        "support": "north"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_north"
+      }
+    },
+    {
+      "when": {
+        "support": "north",
+        "down": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_north_down"
+      }
+    },
+    {
+      "when": {
+        "support": "north",
+        "up": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_north_up"
+      }
+    },
+    {
+      "when": {
+        "support": "north",
+        "west": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_north_west"
+      }
+    },
+    {
+      "when": {
+        "support": "north",
+        "east": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_north_east"
+      }
+    },
+    {
+      "when": {
+        "support": "south"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_south"
+      }
+    },
+    {
+      "when": {
+        "support": "south",
+        "down": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_south_down"
+      }
+    },
+    {
+      "when": {
+        "support": "south",
+        "up": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_south_up"
+      }
+    },
+    {
+      "when": {
+        "support": "south",
+        "west": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_south_west"
+      }
+    },
+    {
+      "when": {
+        "support": "south",
+        "east": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_south_east"
+      }
+    },
+    {
+      "when": {
+        "support": "west"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_west"
+      }
+    },
+    {
+      "when": {
+        "support": "west",
+        "down": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_west_down"
+      }
+    },
+    {
+      "when": {
+        "support": "west",
+        "up": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_west_up"
+      }
+    },
+    {
+      "when": {
+        "support": "west",
+        "north": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_west_north"
+      }
+    },
+    {
+      "when": {
+        "support": "west",
+        "south": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_west_south"
+      }
+    },
+    {
+      "when": {
+        "support": "east"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_east"
+      }
+    },
+    {
+      "when": {
+        "support": "east",
+        "down": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_east_down"
+      }
+    },
+    {
+      "when": {
+        "support": "east",
+        "up": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_east_up"
+      }
+    },
+    {
+      "when": {
+        "support": "east",
+        "north": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_east_north"
+      }
+    },
+    {
+      "when": {
+        "support": "east",
+        "south": "true"
+      },
+      "apply": {
+        "model": "electricity:block/thin/thin_medium_voltage_cable_east_south"
+      }
+    }
+  ]
+}

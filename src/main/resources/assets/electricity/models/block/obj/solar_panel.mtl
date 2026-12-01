@@ -1,0 +1,4 @@
+newmtl None
+Kd 1 1 1
+map_Kd electricity:block/eln/solar_panel_smallsolarpannel
+

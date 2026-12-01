@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "WWW",
+    "LLL",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:black_wool"
+    },
+    "L": {
+      "item": "electricity:low_voltage_cable"
+    }
+  },
+  "result": {
+    "item": "electricity:medium_voltage_cable",
+    "count": 3
+  }
+}

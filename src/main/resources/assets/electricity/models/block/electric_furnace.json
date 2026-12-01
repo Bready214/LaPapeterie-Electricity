@@ -1,0 +1,11 @@
+{
+  "parent": "block/block",
+  "loader": "forge:obj",
+  "model": "electricity:models/block/obj/electric_furnace.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "electricity:block/eln/electric_furnace_3dfurnace"
+  }
+}

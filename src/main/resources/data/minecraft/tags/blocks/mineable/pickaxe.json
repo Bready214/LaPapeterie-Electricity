@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "electricity:fuel_generator_50v",
+    "electricity:fuel_generator_200v",
+    "electricity:battery",
+    "electricity:solar_panel",
+    "electricity:electric_furnace",
+    "electricity:dynamo_50v",
+    "electricity:dynamo_200v"
+  ]
+}

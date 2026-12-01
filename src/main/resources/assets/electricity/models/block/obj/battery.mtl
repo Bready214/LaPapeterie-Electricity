@@ -1,0 +1,8 @@
+newmtl None_BatteryBase.png
+Kd 1 1 1
+map_Kd electricity:block/eln/battery_batterybase
+
+newmtl None_BatteryHiVoltage.png
+Kd 1 1 1
+map_Kd electricity:block/eln/battery_lowcostbattery
+

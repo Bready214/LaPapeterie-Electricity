@@ -1,0 +1,41 @@
+{
+  "textures": {
+    "side": "electricity:block/thin_medium_voltage_cable",
+    "particle": "electricity:block/thin_medium_voltage_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        13.0,
+        9.5
+      ],
+      "to": [
+        9.5,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#side"
+        },
+        "up": {
+          "texture": "#side",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}
