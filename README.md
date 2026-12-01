@@ -1,29 +1,93 @@
-# LaPapeterie - Electricity Age
+<div align="center">
 
-Électricité réaliste : volts, ampères, câbles, générateurs, batteries et machines. Recréation 1.20.1 inspirée d'Electrical Age.
+# ⚡ La Papeterie — Electricity Age
 
-| | |
-|---|---|
-| Minecraft | 1.20.1 |
-| Loader | Forge 47.x |
-| Version | 0.1.1 |
-| Auteurs | Bready (inspiré d'Electrical Age) |
+**Produisez, stockez et distribuez de l’électricité avec des câbles, des générateurs et des machines intégrées à Create.**
 
-## Installation
+![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A)
+![Forge](https://img.shields.io/badge/Forge-47.x-E04E14)
+![Create](https://img.shields.io/badge/Create-6.0.0%2B-8A5CF6)
+![Java](https://img.shields.io/badge/Java-17-007396)
+![Version](https://img.shields.io/badge/version-0.1.1-6C5CE7)
 
-1. Installer Minecraft Forge 1.20.1 (47.x).
-2. Télécharger `electricity-0.1.1.jar` depuis la page [Releases](../../releases/latest).
-3. Placer le jar dans le dossier `mods/` du client et du serveur.
+</div>
 
+---
 
-## Compiler depuis les sources
+## Sommaire
 
-```
+- [Fonctionnalités](#-fonctionnalités)
+- [Prérequis et installation](#-prérequis-et-installation)
+- [Prise en main](#-prise-en-main)
+- [Mesures et sécurité](#-mesures-et-sécurité)
+- [Commandes et configuration](#-commandes-et-configuration)
+- [Compiler depuis les sources](#-compiler-depuis-les-sources)
+- [Crédits et licence](#-crédits-et-licence)
+
+## ✨ Fonctionnalités
+
+Le mod ajoute un réseau électrique simulé avec tension, courant, puissance, câblage et machines alimentées.
+
+### Production et stockage
+- **Dynamos Create** basse et moyenne tension : produisent de l’électricité à partir de l’énergie mécanique.
+- **Générateurs à combustible** : fournissent de l’électricité en consommant du carburant lorsqu’ils alimentent effectivement le réseau.
+- **Panneaux solaires** : leur production dépend de la visibilité du ciel et de son obscurcissement.
+- **Batterie** : stocke l’énergie électrique et peut la restituer au réseau.
+
+### Transport et utilisation
+- Câbles de **basse tension (50 V)** et de **moyenne tension (200 V)**.
+- Variantes de câbles fins pour les installations posées sur les surfaces.
+- **Four électrique** alimenté par le réseau, avec traitement des recettes de cuisson vanilla.
+- **Multimètre** pour mesurer la tension, le courant et la puissance sur les câbles et les machines.
+- Onglet créatif dédié aux blocs et objets du mod.
+
+## 📦 Prérequis et installation
+
+| Composant | Version | Requis ? |
+|---|---|---|
+| Minecraft | 1.20.1 | Oui |
+| Minecraft Forge | 47.x | Oui |
+| [Create](https://www.curseforge.com/minecraft/mc-mods/create) | 6.0.0 ou plus récent | **Oui** |
+
+1. Installez Create 6.x dans une instance Minecraft 1.20.1 avec Forge 47.x.
+2. Téléchargez [`electricity-0.1.1.jar`](../../releases/latest) depuis les [Releases](../../releases).
+3. Placez le JAR dans `mods/` du client et du serveur.
+4. En multijoueur, installez des versions compatibles des dépendances des deux côtés.
+
+## 🎮 Prise en main
+
+1. Placez une dynamo Create ou un générateur pour produire de l’énergie.
+2. Reliez la source, les câbles et les machines à alimenter avec les blocs électriques adaptés.
+3. Ajoutez une batterie pour stocker l’énergie, selon votre installation.
+4. Utilisez le **multimètre** sur un câble ou une machine pour relever les valeurs du réseau.
+5. Consultez les interfaces des machines pour leurs états et options.
+
+Les tensions nominales des câbles et des machines comptent : choisissez le réseau correspondant à votre installation.
+
+## 🔌 Mesures et sécurité
+
+- Les câbles sont conçus pour des niveaux de tension et courants maximum différents; respectez leurs valeurs nominales.
+- Le multimètre affiche notamment tension, courant et puissance; sur un câble, il permet également de consulter sa limite de courant et son échauffement.
+- Une surtension importante et persistante peut déclencher la logique de protection des nœuds électriques. Prenez en compte les valeurs du réseau lorsque vous raccordez vos machines.
+
+## 💬 Commandes et configuration
+
+Aucune commande ou configuration dédiée n’est déclarée par Electricity Age. Les blocs, les câbles, le multimètre et les interfaces des machines sont les outils de gestion du réseau.
+
+## 🛠️ Compiler depuis les sources
+
+Prérequis : **JDK 17**.
+
+```bash
+# Windows
+./gradlew.bat build
+
+# Linux / macOS
 ./gradlew build
 ```
 
-Le jar est produit dans `build/libs/`. Java 17 requis.
+Le JAR est généré dans `build/libs/`.
 
-## Licence
+## 📄 Crédits et licence
 
-LGPL-3.0 (code) / CC BY-NC-SA 3.0 (assets Electrical Age)
+Recréation 1.20.1 inspirée d’**Electrical Age**. Licence indiquée par le projet : **LGPL-3.0 pour le code** et **CC BY-NC-SA 3.0 pour les assets Electrical Age**. Consultez les fichiers de licence et crédits du dépôt avant toute redistribution ou réutilisation des ressources.
