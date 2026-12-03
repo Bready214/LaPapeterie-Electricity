@@ -17,12 +17,12 @@
 ## Sommaire
 
 - [Fonctionnalités](#-fonctionnalités)
-- [Prérequis et installation](#-prérequis-et-installation)
+- [Installation](#-installation)
 - [Prise en main](#-prise-en-main)
 - [Mesures et sécurité](#-mesures-et-sécurité)
 - [Commandes et configuration](#-commandes-et-configuration)
 - [Compiler depuis les sources](#-compiler-depuis-les-sources)
-- [Mods de la suite « La Papeterie »](#-mods-de-la-suite--la-papeterie-)
+- [La suite La Papeterie](#-la-suite-la-papeterie)
 - [Crédits et licence](#-crédits-et-licence)
 
 ## ✨ Fonctionnalités
@@ -42,7 +42,7 @@ Le mod ajoute un réseau électrique simulé avec tension, courant, puissance, c
 - **Multimètre** pour mesurer la tension, le courant et la puissance sur les câbles et les machines.
 - Onglet créatif dédié aux blocs et objets du mod.
 
-## 📦 Prérequis et installation
+## 📦 Installation
 
 | Composant | Version | Requis ? |
 |---|---|---|
@@ -89,7 +89,7 @@ Prérequis : **JDK 17**.
 
 Le JAR est généré dans `build/libs/`.
 
-## 🧩 Mods de la suite « La Papeterie »
+## 🧩 La suite La Papeterie
 
 La Papeterie est une suite de mods développée par **Bready**, en collaboration avec **Yahiito**. Les projets restent indépendants : leurs dépendances sont indiquées dans chaque dépôt.
 
